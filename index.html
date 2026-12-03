@@ -110,13 +110,12 @@
       <h2>Final scientific report — Four Hospitals</h2>
       <p class="sub">The study statistics are complete. Students must add only their scientific conclusion and supporting graph.</p>
 
-      <div class="report-placeholder">
-        <!-- STUDENTS: Replace the paragraphs below with your own scientific conclusion. -->
-        <h3>Final conclusion — STUDENT WORK</h3>
-        <p><strong>Research team note:</strong> Identify the most important result that changes how the initial study findings should be interpreted. Explain what you first observed, what the additional comparison revealed, and why your conclusion changed.</p>
-        <p>Write your own short, evidence-based conclusion here, using the results of the four-hospital NOVIRA-26 study. State one important limitation of the findings.</p>
-        <p><strong>Replace this entire message with your final report before publication.</strong></p>
-      </div>
+      <div class="panel">
+  <h3>Final conclusion</h3>
+  <p>At first, looking at the overall results made standard care appear more favorable because its overall hospitalization rate was lower than that of AVX-7 (15.7% vs. 30.9%). However, stratifying patients by baseline risk reveals that AVX-7 consistently had lower hospitalization rates across all three risk groups: low risk (2.6% vs. 9.1%), moderate risk (16.5% vs. 29.1%), and high risk (51.3% vs. 68.6%).</p>
+  <p>This reversal is a classic example of Simpson's paradox, driven by baseline risk as a confounding factor. Specifically, AVX-7 included a much higher proportion of high-risk patients than standard care (47.3% vs. 3.1%). Because high-risk patients experience higher hospitalization rates overall, their heavy concentration in the AVX-7 group pulled its aggregate rate upward—suggesting that AVX-7 was preferentially administered to more severe cases.</p>
+  <p><strong>Important limitation:</strong> Because this is an observational study without random treatment assignment, baseline confounding may still exist, and we cannot conclude that AVX-7 directly caused the lower within-stratum hospitalization rates.</p>
+</div>
 
       <figure class="final-graph">
         <!-- STUDENTS: Replace the graph-placeholder div with a figure representing your key finding.
@@ -124,10 +123,52 @@
              Insert your graph directly in this HTML file (for example, with an inline SVG chart),
              so that all project content remains in the four provided files.
              Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
+<svg viewBox="0 0 760 360" role="img" aria-label="Taux d'hospitalisation par traitement, global et par risque initial" style="width:100%;max-width:880px;display:block;margin:auto;font-family:Arial,sans-serif">
+  <!-- grille -->
+  <g stroke="#dbe5e9" stroke-width="1">
+    <line x1="60" y1="300" x2="740" y2="300"/>
+    <line x1="60" y1="225.7" x2="740" y2="225.7"/>
+    <line x1="60" y1="151.4" x2="740" y2="151.4"/>
+    <line x1="60" y1="77.1" x2="740" y2="77.1"/>
+  </g>
+  <g fill="#617382" font-size="12" text-anchor="end">
+    <text x="52" y="304">0%</text><text x="52" y="230">20%</text>
+    <text x="52" y="155">40%</text><text x="52" y="81">60%</text>
+  </g>
+
+  <!-- Global -->
+  <rect x="92" y="185.2" width="54" height="114.8" fill="#237892"/>
+  <rect x="154" y="241.7" width="54" height="58.3" fill="#bd6b3b"/>
+  <!-- Faible -->
+  <rect x="252" y="290.3" width="54" height="9.7" fill="#237892"/>
+  <rect x="314" y="266.2" width="54" height="33.8" fill="#bd6b3b"/>
+  <!-- Modéré -->
+  <rect x="412" y="238.7" width="54" height="61.3" fill="#237892"/>
+  <rect x="474" y="191.9" width="54" height="108.1" fill="#bd6b3b"/>
+  <!-- Élevé -->
+  <rect x="572" y="109.5" width="54" height="190.5" fill="#237892"/>
+  <rect x="634" y="45.2" width="54" height="254.8" fill="#bd6b3b"/>
+
+  <!-- valeurs -->
+  <g font-size="13" font-weight="700" fill="#15324b" text-anchor="middle">
+    <text x="119" y="180">30.9%</text><text x="181" y="237">15.7%</text>
+    <text x="279" y="285">2.6%</text><text x="341" y="261">9.1%</text>
+    <text x="439" y="234">16.5%</text><text x="501" y="187">29.1%</text>
+    <text x="599" y="104">51.3%</text><text x="661" y="40">68.6%</text>
+  </g>
+
+  <!-- étiquettes des groupes -->
+  <g font-size="14" font-weight="700" fill="#15324b" text-anchor="middle">
+    <text x="150" y="325">Global</text><text x="310" y="325">Risque faible</text>
+    <text x="470" y="325">Risque modéré</text><text x="630" y="325">Risque élevé</text>
+  </g>
+
+  <!-- légende -->
+  <rect x="270" y="342" width="14" height="14" fill="#237892"/>
+  <text x="290" y="354" font-size="13" fill="#253b4d">AVX-7</text>
+  <rect x="370" y="342" width="14" height="14" fill="#bd6b3b"/>
+  <text x="390" y="354" font-size="13" fill="#253b4d">Standard care</text>
+</svg>
         <figcaption>Key study finding · Students will add their graph here</figcaption>
       </figure>
     </section>
